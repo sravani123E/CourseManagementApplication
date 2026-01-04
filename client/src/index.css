@@ -1,0 +1,104 @@
+:root{
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --primary: #0b2545; /* deep navy */
+  --accent: #b58900;  /* muted gold */
+  --muted: #6b7280;
+  --success: #2f9e44;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: #0f172a;
+}
+
+.app-navbar {
+  background: linear-gradient(180deg, var(--primary), #092036);
+  color: white;
+  padding: 0.6rem 0;
+  box-shadow: 0 4px 14px rgba(11,37,69,0.12);
+}
+
+.app-navbar .navbar-brand {
+  color: #fff !important;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.app-navbar .nav-link {
+  color: rgba(255,255,255,0.92) !important;
+  margin-right: 12px;
+  transition: color .15s ease, transform .08s ease;
+}
+
+.app-navbar .nav-link:hover {
+  color: var(--accent) !important;
+  transform: translateY(-1px);
+}
+
+.app-navbar .nav-link.active {
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 6px;
+}
+
+.app-navbar .navbar-toggler {
+  border-color: rgba(255,255,255,0.18);
+}
+
+.app-navbar .navbar-toggler-icon {
+  filter: invert(1) brightness(2) contrast(1.2);
+}
+
+@media (max-width: 576px) {
+  .app-navbar .nav-link {
+    margin-right: 0;
+    padding: 8px 12px;
+  }
+}
+
+.navbar .navbar-brand, .navbar a {
+  color: #fff !important;
+}
+
+.container {
+  max-width: 1100px;
+}
+
+.card {
+  background: var(--surface);
+  border: none;
+  box-shadow: 0 6px 18px rgba(9,16,30,0.06);
+}
+
+.btn-primary {
+  background: var(--primary);
+  border: none;
+  color: #fff;
+}
+
+.btn-outline-primary {
+  color: var(--primary);
+  border-color: rgba(11,37,69,0.12);
+}
+
+.form-control {
+  border-radius: 6px;
+}
+
+input, textarea {
+  margin: 4px 0;
+}
+
+.toast-wrapper {
+  z-index: 1100;
+}
+
+.footer {
+  margin-top: 48px;
+  padding: 24px 0;
+  text-align: center;
+  color: var(--muted);
+}
